@@ -1,0 +1,7 @@
+{
+  "name": "AI Voice Assistant",
+  "description": "A real-time voice-controlled virtual assistant using Gemini Live API to control smart home devices and answer queries.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
